@@ -1,0 +1,25 @@
+# Ignore local virtual envs
+.venv
+venv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local config
+.env
+.env.*
+
+# Ignore notebooks and data
+*.ipynb
+
+# Ignore build artifacts
+build/
+dist/
+*.egg-info
+
+# Ignore Git files
+.git
+.gitignore
