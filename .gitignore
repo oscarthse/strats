@@ -8,4 +8,22 @@ wheels/
 
 # Virtual environments
 .venv
+venv/
 
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+.amazonq/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
